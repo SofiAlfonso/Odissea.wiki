@@ -29,6 +29,6 @@
     iv. [Retrospective 4](#)
 
 ## Activities
-1. [Team members](#)
+1. [Team members](TeamMembers.md)
 2. [Product vision](ProductVision.md)
 
