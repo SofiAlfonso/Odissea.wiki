@@ -23,10 +23,10 @@
    15. [Weekly 15: 2024-05-14](#)
 
 2. Retrospective
-    i. [Retrospective 1](#)
-    ii. [Retrospective 2](#)
-    iii. [Retrospective 3](#)
-    iv. [Retrospective 4](#)
+    1. [Retrospective 1](#)
+    2. [Retrospective 2](#)
+    3. [Retrospective 3](#)
+    4. [Retrospective 4](#)
 
 ## Activities
 1. [Team members](TeamMembers.md)
