@@ -6,7 +6,7 @@
 
 ## Reports
 1. Weekly meetings
-   1. [Weekly 1: 2024-07-29](Weekly_1_(29-07-24))
+   1. [Weekly 1: 2024-07-29](Weekly_1_(29‐07‐24))
    2. [Weekly 2: 2024-02-07](#)
    3. [Weekly 3: 2024-02-12](#)
    4. [Weekly 4: 2024-02-22](#)
