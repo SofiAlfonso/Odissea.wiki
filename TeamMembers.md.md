@@ -1,5 +1,5 @@
 # Team Members 
 
-- Ana Sofia Alfonso Moncada (Scrum Master)
-- tomás Gañan Rivera (Product Owner)
-- David Alejandro Ramírez Agudelo (Team Member)
+- Ana Sofia Alfonso Moncada__**Scrum Master**
+- tomás Gañan Rivera__**Product Owner**
+- David Alejandro Ramírez Agudelo__**Team Member**
