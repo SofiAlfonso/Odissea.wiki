@@ -31,5 +31,5 @@
 ## Activities
 1. [Team members](TeamMembers.md)
 2. [Product vision](ProductVision.md)
-3. [ER Diagram](ER_Diagram)
+3. [Domain model](DomainModel.md)
 
