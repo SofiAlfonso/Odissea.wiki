@@ -1,4 +1,4 @@
-#MUST 
+# MUST 
 
 >*  The Website must support for text translation between multiple languages. 
 
@@ -10,7 +10,7 @@
 
  
 
-#SHOULD 
+# SHOULD 
 
 > * The text translation option should have Intuitive interface for manually entering text. 
 
@@ -22,7 +22,7 @@
 
  
 
-#COULD 
+# COULD 
 
 > * The Website could come with an incorporated currency converter. 
 
@@ -32,7 +32,7 @@
 
  
 
-#WOULD 
+# WOULD 
 
 > * The website would be available in major web browsers (Chrome, Edge, Opera,...) 
 
