@@ -42,7 +42,7 @@
  
 > * FR13: The Website would come with an incorporated currency converter. 
 
-> * DESCARTADO:The website would be able to adapt to the origin language of the user. 
+> * DESCARTADO: The website would be able to adapt to the origin language of the user. 
 
 > * DESCARTADO: The website would look good well both, in Mobile devices and computers. 
 
