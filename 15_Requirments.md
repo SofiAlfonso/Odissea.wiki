@@ -28,19 +28,21 @@
 
 # COULD 
 
-> * FR09: The Website could provide the user with useful information (Places of interest) about the country of destination. 
+> * FR09: The user would be able to register on the website. 
 
-> * FR10: The Website could come with an incorporated currency converter. 
+> * FR10: The translated text could be read out loud by the AI voice model. 
 
-> * FR11: The user could be able to register on the website. 
 
- 
 
 # WOULD 
 
-> * FR12: The website would be available in major web browsers (Chrome, Edge, Opera,...)
+> * FR11: The website would be available in major web browsers (Chrome, Edge, Opera,...)
+
+> * FR12: The Website could provide the user with useful information (Places of interest) about the country of destination. 
  
-> * FR13: The translated text would be read out loud by the AI voice model. 
+> * FR13: The Website would come with an incorporated currency converter. 
+
+> * DESCARTADO:The website would be able to adapt to the origin language of the user. 
 
 > * DESCARTADO: The website would look good well both, in Mobile devices and computers. 
 
