@@ -20,7 +20,7 @@
 
 > * FR08: The Website should have the Functionality to convert spoken voice into text. 
 
-> * DESCARTADO: The speech to text option could have Integration with robust and accurate speech recognition. 
+> * DESCARTED: The speech to text option could have Integration with robust and accurate speech recognition. 
 
  
 
@@ -42,10 +42,10 @@
  
 > * FR13: The Website would come with an incorporated currency converter. 
 
-> * DESCARTADO: The website would be able to adapt to the origin language of the user. 
+> * DESCARTED: The website would be able to adapt to the origin language of the user. 
 
-> * DESCARTADO: The website would look good well both, in Mobile devices and computers. 
+> * DESCARTED: The website would look good well both, in Mobile devices and computers. 
 
-> * DESCARTADO: The website would have Fast response times for generating examples and suggestions. 
+> * DESCARTED: The website would have Fast response times for generating examples and suggestions. 
 
-> * DESCARTADO: The translated text would be read out loud by the AI voice model. 
+> * DESCARTED: The translated text would be read out loud by the AI voice model. 
