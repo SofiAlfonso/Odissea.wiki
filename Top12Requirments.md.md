@@ -1,4 +1,5 @@
 # MUST
+
 * FR01: The system must support text translation between multiple languages, at least 100 languages without errors.  
 
 * FR02: The system must be able to recognize, from images taken with camera devices, the text, 90% of the text on image needs to be recognized.  
@@ -23,4 +24,6 @@
 
 * FR11: The user should get into the account full filling correctly the login information on at most 4 seconds.  
 
-* FR12: The system would give useful information (suggestions of places of interest) about the country visited, using an AI assistant. Each recommendation in at most 1 second and of at most 1000 words. 
+# COULD 
+
+* FR12: The translated text could be read out loud by the AI voice model. Each word on at most 1 second.
