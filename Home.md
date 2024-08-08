@@ -32,5 +32,5 @@
 1. [Team members](TeamMembers.md)
 2. [Product vision](ProductVision.md)
 3. [Domain model](DomainModel.md)
-4. [Requierments](Requirments)
+4. [Top 12 requierments](Top12Requirments.md)
 
