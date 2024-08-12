@@ -8,7 +8,7 @@
 1. Weekly meetings
    1. [Weekly 1: 29-07-2024](Weekly_1_(29‐07‐24))
    2. [Weekly 2: 05-08-2024](Weekly_2_(05‐08‐24))
-   3. [Weekly 3: ](#)
+   3. [Weekly 3: ]([Weekly III: 12‐08‐2024])
    4. [Weekly 4: ](#)
    5. [Weekly 5: ](#)
    6. [Weekly 6: ](#)
