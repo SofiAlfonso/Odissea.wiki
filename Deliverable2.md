@@ -2,9 +2,9 @@
 
 > [1.1.Deployment Diagram](DeploymentDiagram)
 
-> [1.2.Components Diagram](Components Diagram)
+> [1.2.Components Diagram](ComponentsDiagram)
 
-> [1.3.Data model](Data model)
+> [1.3.Data model](Datamodel)
 
 ## [2. Mockups](Mockups)
 
