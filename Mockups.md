@@ -1,5 +1,5 @@
 # Home
-![image](https://github.com/user-attachments/assets/526cacc1-829e-419b-bf11-7ebca943b858)
+![image](https://github.com/user-attachments/assets/9eec21b7-efc2-4c48-9d6b-1bcf1df8871c)
 
 # Text translator
 ![image](https://github.com/user-attachments/assets/910be50c-d6c1-4bda-bcb2-6cb25b27e2aa)
