@@ -1,4 +1,4 @@
-# ESCUELA DE CIENCIAS APLICADAS E INGENIERÍAS-Retrospective 1 
+# ESCUELA DE CIENCIAS APLICADAS E INGENIERÍAS-Retrospective 2
 ![image](https://github.com/user-attachments/assets/1d5e8158-0cd1-4103-b968-c5e05745a55c)
 
 # What should we continue to do? 
