@@ -6,3 +6,4 @@
 # 2. Corporate Image
 
 > * [Brand Identity](BrandIdentity.md)
+> * [Project incorporation](ProjectIncorporation)
