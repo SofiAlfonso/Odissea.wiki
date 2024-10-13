@@ -1,3 +1,3 @@
 # Architecture & Data
-> [Deployment Diagram](DeploymentDiagram)
-> [Component Diagram](ComponentDiagram)
+>*  [Deployment Diagram](DeploymentDiagram)
+>*  [Component Diagram](ComponentDiagram)
