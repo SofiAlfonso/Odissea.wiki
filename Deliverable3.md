@@ -5,4 +5,4 @@
 
 # 2. Corporate Image
 
-> * [Brand Identity]()
+> * [Brand Identity](BrandIdentity.md)
