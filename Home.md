@@ -17,10 +17,10 @@
    9. [Weekly 9: 23-09-2024](Weekly_9_(23-09-24))
    10. [Weekly 10: 30-09-2024](Weekly_10_(30-09-24))
    11. [Weekly 11: 14-10-2024 ](Weekly_11_(14-10-24))
-   12. [Weekly 12: ](#)
-   13. [Weekly 13: ](#)
-   14. [Weekly 14: ](#)
-   15. [Weekly 15: ](#)
+   12. [Weekly 12: 21-10-2024](Weekly_12_(21-10-2024))
+   13. [Weekly 13: 28-10-2024 ](Weekly_13_(28-10-2024))
+   14. [Weekly 14: 04-11-2024](Weekly_14_(04-11-2024))
+
 
 2. Retrospective
     1. [Retrospective 1](Retrospective1)
