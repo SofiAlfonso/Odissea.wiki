@@ -1,3 +1,6 @@
+# ESCUELA DE CIENCIAS APLICADAS E INGENIERÍAS-Retrospective 4
+![image](https://github.com/user-attachments/assets/1d5e8158-0cd1-4103-b968-c5e05745a55c)
+
 # What should we continue to do?
 > * Maintain the detailed weekly activity tracking, which has provided clarity and structure for individual and team contributions.
 > * Continue improving task-specific implementations such as the speech functionality and suggestions toggle, which were handled effectively.
